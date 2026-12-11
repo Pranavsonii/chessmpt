@@ -1,4 +1,4 @@
-# Kingdom of Chess: a tournament, played live
+# Gambit Arena: a tournament, played live
 
 A tournament module with live 1-on-1 chess. A **coach** creates and runs tournaments.
 **Students** join, press **Find opponent**, are auto-paired and dropped straight into a
@@ -146,13 +146,13 @@ API on http://localhost:4000/api/v1, web on **http://localhost:3000**.
 
 | Role | Email | Password |
 | ---- | ----- | -------- |
-| Coach | `coach@koc.test` | `Coach@123` |
-| Student | `aarav@koc.test` | `Student@123` |
-| Student | `diya@koc.test` | `Student@123` |
-| Student | `vihaan@koc.test` | `Student@123` |
-| Student | `ananya@koc.test` | `Student@123` |
-| Student | `arjun@koc.test` | `Student@123` |
-| Student | `ishaan@koc.test` | `Student@123` |
+| Coach | `coach@gambit.test` | `Coach@123` |
+| Student | `aarav@gambit.test` | `Student@123` |
+| Student | `diya@gambit.test` | `Student@123` |
+| Student | `vihaan@gambit.test` | `Student@123` |
+| Student | `ananya@gambit.test` | `Student@123` |
+| Student | `arjun@gambit.test` | `Student@123` |
+| Student | `ishaan@gambit.test` | `Student@123` |
 
 ---
 
@@ -162,9 +162,9 @@ The login cookie is shared by every tab of one browser profile, so each player n
 their own browser or profile: e.g. a normal Chrome window, an Incognito window, and
 Firefox.
 
-1. **Students join.** In window A log in as `aarav@koc.test`, in window B as
-   `diya@koc.test`. Each opens **Diwali Blitz Cup** (status *Open*) and clicks **Join**.
-2. **Coach starts it.** In window C log in as `coach@koc.test`, open the same
+1. **Students join.** In window A log in as `aarav@gambit.test`, in window B as
+   `diya@gambit.test`. Each opens **Diwali Blitz Cup** (status *Open*) and clicks **Join**.
+2. **Coach starts it.** In window C log in as `coach@gambit.test`, open the same
    tournament and click **Start tournament** (status becomes *Ongoing*; it needs at
    least 2 joined students). The students' pages update by themselves.
 3. **Find opponent.** Both students click **Find opponent**. The server pairs them

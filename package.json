@@ -1,7 +1,7 @@
 {
   "name": "chessmpt",
   "private": true,
-  "description": "Kingdom of Chess — tournament module with live 1-on-1 play",
+  "description": "Gambit Arena — tournament module with live 1-on-1 play",
   "workspaces": [
     "apps/api",
     "apps/web"

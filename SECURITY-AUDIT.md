@@ -1,4 +1,4 @@
-# Security & Code Quality Audit: Kingdom of Chess
+# Security & Code Quality Audit: Gambit Arena
 
 **Date:** 15/10/2026 · **Scope:** whole monorepo at Phase 10 (`apps/api`, `apps/web`, Docker, config, dependencies) · **Branch with fixes:** `security-audit-ux`
 

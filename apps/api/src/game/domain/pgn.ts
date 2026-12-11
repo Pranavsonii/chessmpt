@@ -34,7 +34,7 @@ export function setGameHeaders(
   },
 ): void {
   chess.setHeader('Event', h.event);
-  chess.setHeader('Site', 'Kingdom of Chess');
+  chess.setHeader('Site', 'Gambit Arena');
   chess.setHeader('Date', pgnDate(h.date));
   chess.setHeader('White', h.white);
   chess.setHeader('Black', h.black);

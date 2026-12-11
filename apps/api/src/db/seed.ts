@@ -8,13 +8,13 @@ import { NewTournament, tournaments, users, UserRole } from './schema';
 export const SEED_PASSWORDS = { coach: 'Coach@123', student: 'Student@123' };
 
 const SEED_USERS: { email: string; name: string; role: UserRole }[] = [
-  { email: 'coach@koc.test', name: 'Coach Ramesh', role: 'coach' },
-  { email: 'aarav@koc.test', name: 'Aarav Sharma', role: 'student' },
-  { email: 'diya@koc.test', name: 'Diya Patel', role: 'student' },
-  { email: 'vihaan@koc.test', name: 'Vihaan Reddy', role: 'student' },
-  { email: 'ananya@koc.test', name: 'Ananya Iyer', role: 'student' },
-  { email: 'arjun@koc.test', name: 'Arjun Nair', role: 'student' },
-  { email: 'ishaan@koc.test', name: 'Ishaan Gupta', role: 'student' },
+  { email: 'coach@gambit.test', name: 'Coach Ramesh', role: 'coach' },
+  { email: 'aarav@gambit.test', name: 'Aarav Sharma', role: 'student' },
+  { email: 'diya@gambit.test', name: 'Diya Patel', role: 'student' },
+  { email: 'vihaan@gambit.test', name: 'Vihaan Reddy', role: 'student' },
+  { email: 'ananya@gambit.test', name: 'Ananya Iyer', role: 'student' },
+  { email: 'arjun@gambit.test', name: 'Arjun Nair', role: 'student' },
+  { email: 'ishaan@gambit.test', name: 'Ishaan Gupta', role: 'student' },
 ];
 
 const BCRYPT_COST = 10;
@@ -55,7 +55,7 @@ function tomorrowIst(hour: number): Date {
 
 async function seedTournaments(db: Database) {
   const coach = await db.query.users.findFirst({
-    where: eq(users.email, 'coach@koc.test'),
+    where: eq(users.email, 'coach@gambit.test'),
   });
   if (!coach) throw new Error('Coach was not seeded');
 

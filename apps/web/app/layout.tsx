@@ -7,7 +7,7 @@ const sans = Plus_Jakarta_Sans({ variable: "--font-sans", subsets: ["latin"] });
 const mono = JetBrains_Mono({ variable: "--font-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "Kingdom of Chess", template: "%s · Kingdom of Chess" },
+  title: { default: "Gambit Arena", template: "%s · Gambit Arena" },
   description: "Tournaments with live 1-on-1 chess",
 };
 

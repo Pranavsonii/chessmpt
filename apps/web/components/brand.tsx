@@ -11,8 +11,8 @@ export function Brand({ href = "/", className }: { href?: string; className?: st
         ♚
       </span>
       <span className="leading-none">
-        <span className="text-brand">Kingdom</span>{" "}
-        <span className="text-primary">of Chess</span>
+        <span className="text-brand">Gambit</span>{" "}
+        <span className="text-primary">Arena</span>
       </span>
     </Link>
   );

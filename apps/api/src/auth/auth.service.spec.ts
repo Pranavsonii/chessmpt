@@ -9,7 +9,7 @@ const SECRET = 'unit-test-secret-that-is-long-enough!!';
 
 const student: User = {
   id: '11111111-1111-1111-1111-111111111111',
-  email: 'aarav@koc.test',
+  email: 'aarav@gambit.test',
   passwordHash: bcrypt.hashSync('Student@123', 4), // low cost: tests stay fast
   name: 'Aarav Sharma',
   role: 'student',
@@ -38,7 +38,7 @@ describe('AuthService.login', () => {
   it('returns the public user and a token for correct credentials', async () => {
     const { service } = setup(student);
     const { user, token } = await service.login(
-      'aarav@koc.test',
+      'aarav@gambit.test',
       'Student@123',
     );
 
@@ -54,13 +54,13 @@ describe('AuthService.login', () => {
 
   it('rejects a wrong password', async () => {
     const { service } = setup(student);
-    await expectInvalidCredentials(service.login('aarav@koc.test', 'nope123'));
+    await expectInvalidCredentials(service.login('aarav@gambit.test', 'nope123'));
   });
 
   it('rejects an unknown email with the SAME error (no user enumeration)', async () => {
     const { service } = setup(undefined);
     await expectInvalidCredentials(
-      service.login('ghost@koc.test', 'Student@123'),
+      service.login('ghost@gambit.test', 'Student@123'),
     );
   });
 });
@@ -68,7 +68,7 @@ describe('AuthService.login', () => {
 describe('AuthService.verifyToken', () => {
   it('accepts a token it signed', async () => {
     const { service } = setup(student);
-    const { token } = await service.login('aarav@koc.test', 'Student@123');
+    const { token } = await service.login('aarav@gambit.test', 'Student@123');
     expect(service.verifyToken(token)).toEqual({
       id: student.id,
       role: 'student',
@@ -77,7 +77,7 @@ describe('AuthService.verifyToken', () => {
 
   it('rejects a token whose payload was edited (e.g. role -> coach)', async () => {
     const { service } = setup(student);
-    const { token } = await service.login('aarav@koc.test', 'Student@123');
+    const { token } = await service.login('aarav@gambit.test', 'Student@123');
     const [header, , signature] = token.split('.');
     const forgedPayload = Buffer.from(
       JSON.stringify({ sub: student.id, role: 'coach' }),
